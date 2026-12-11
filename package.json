@@ -18,7 +18,7 @@
     "analyze": "size-limit --why",
     "prepare": "husky && tsdx build",
     "preversion": "npm run build",
-    "postversion": "git push --follow-tags --no-verify && npm publish"
+    "postversion": "git push --follow-tags --no-verify"
   },
   "peerDependencies": {},
   "prettier": {
